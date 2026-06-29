@@ -6,5 +6,6 @@ Work centers on translating customer and operational problems into practical AI 
 
 **Portfolio:** [rexchang.dev](https://rexchang.dev)  
 **Technical annex:** [faq-surge-assistant](https://github.com/naughtyrex/faq-surge-assistant) — multilingual LLM workflow demo exploring routing, retrieval, caching, and evaluation tradeoffs.
+**Writing:** [Medium](https://medium.com/@rexchangtw) — applied AI systems notes on RAG, LLM workflows, evaluation, and deployment tradeoffs.
 
 Open to applied AI, solutions architecture, and forward-deployed AI roles.
